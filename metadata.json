@@ -1,0 +1,7 @@
+{
+  "name": "MeowScarf AI Designer",
+  "description": "Transform your cat's photo into a festive masterpiece with AI-designed New Year scarves and bibs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
